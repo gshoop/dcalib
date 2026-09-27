@@ -21,7 +21,7 @@ classifiers = [
 
 # adc2kev is not on PyPI: install it editable from ~/adc2kev-python first (see README).
 dependencies = [
-    "adc2kev>=2.2.7",
+    "adc2kev>=2.2.8",
     "numpy>=1.24.0,<2.0",
     "scipy>=1.10.0",
     "h5py>=3.8.0",

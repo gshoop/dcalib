@@ -632,7 +632,7 @@ class TestSystemMapWidget:
         menu = map_widget.build_context_menu(NODE, BOARD, channel)
         actions = [a for a in menu.actions() if not a.isSeparator()]
         assert [a.text().split("  ")[0] for a in actions] == ["Fit Channel", "Fit Board"]
-        assert "A39" in actions[0].text()  # odd board: position 1 is A39
+        assert "A01" in actions[0].text()  # odd board: position 1 is A01
         with qtbot.waitSignal(map_widget.fit_channel_requested, timeout=1000) as blocker:
             actions[0].trigger()
         assert blocker.args == [channel]

@@ -28,7 +28,7 @@ The model covers the fixed deployment grid (nodes 1-10 x boards 15-30, from
 ``adc2kev.tools.geometry``) and lays each board out in physical electrode
 order via :class:`~adc2kev.tools.electrode_map.ElectrodeMap`: 39 anode
 strips in panel coordinates (position 1 on the low-node side, so odd boards
-show A39 first) and 8 cathodes C01..C08.
+show A01 first and even boards A39 first) and 8 cathodes C01..C08.
 """
 
 from __future__ import annotations

@@ -6,7 +6,8 @@ channel) reads which electrode depends on the board parity and comes from
 adc2kev's :class:`~adc2kev.tools.electrode_map.ElectrodeMap` (the packaged
 ``.cmf`` load-balance files). Physical strip positions follow
 ``ElectrodeMap.physical_strip_position``: position 1 is the anode on the
-low-node side of the panel.
+low-node side of the panel, so odd boards read ``A01``-``A39`` and even boards
+``A39``-``A01`` (the orientation of ``coords.pos`` in ``~/ChannelPositioning``).
 
 The adc2kev cache splits every board's hits into ``anode_*`` and ``cathode_*``
 datasets with the parser's polarity map; for the active boards (15-30) that

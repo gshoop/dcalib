@@ -1,7 +1,8 @@
 """The Board grid tab: one board's anodes as small multiples (plan section 9).
 
 The 39 anodes of the selected board in physical strip order (position 1 = the
-low-node side, :meth:`ElectrodeMap.physical_strip_position`), eight to a row.
+low-node side, :meth:`ElectrodeMap.physical_strip_position`, so odd boards start
+at A01 and even boards at A39), eight to a row.
 Each cell shows the stored pooled slice points and the curve g(r), and its
 frame has the anode's status colour (the System Map's categories). Everything
 comes from the stored results (:meth:`~dcalib.gui.session.DepthSession.board_grid`):

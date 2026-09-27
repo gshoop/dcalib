@@ -361,8 +361,8 @@ class TestLayout:
         assert channels == set(ACTIVE_CHANNELS)
 
     def test_parity_flip(self) -> None:
-        assert _layout().boards[(NODE, EVEN_BOARD)].anodes[0].label == "A01"
-        assert _layout().boards[(NODE, BOARD)].anodes[0].label == "A39"
+        assert _layout().boards[(NODE, EVEN_BOARD)].anodes[0].label == "A39"
+        assert _layout().boards[(NODE, BOARD)].anodes[0].label == "A01"
 
     def test_locate_and_cell(self) -> None:
         model = _layout()
@@ -485,7 +485,7 @@ class TestBuild:
 
     def test_custom_electrode_map(self) -> None:
         model = build_system_map({}, electrode_map=ElectrodeMap.from_packaged_files())
-        assert model.boards[(NODE, BOARD)].anodes[0].label == "A39"
+        assert model.boards[(NODE, BOARD)].anodes[0].label == "A01"
 
 
 # ---------------------------------------------------------------------------
@@ -640,9 +640,9 @@ class TestTooltip:
             },
             review="rejected",
         )
-        text = build_cell_tooltip(channel, "A17", 23, "anode", view)
+        text = build_cell_tooltip(channel, "A02", 2, "anode", view)
         assert text.splitlines() == [
-            "A17 (strip position 23)",
+            "A02 (strip position 2)",
             "Node 3  Board 17  RENA 0  Ch 12",
             "Status: ok",
             "Review: rejected",
